@@ -1,0 +1,20 @@
+{
+    "S001": {
+        "name": "Aisha Khan",
+        "age": 16,
+        "grade": "10",
+        "email": "aisha.khan@example.com"
+    },
+    "S002": {
+        "name": "Bilal Ahmed",
+        "age": 17,
+        "grade": "11",
+        "email": "bilal.ahmed@example.com"
+    },
+    "S003": {
+        "name": "Sara Malik",
+        "age": 15,
+        "grade": "9",
+        "email": "sara.malik@example.com"
+    }
+}
